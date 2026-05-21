@@ -1,0 +1,6 @@
+.venv/
+*.pt
+runs/
+__pycache__/
+.idea/
+.vscode/
